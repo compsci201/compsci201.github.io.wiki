@@ -44,8 +44,11 @@ Push your changes:
 When you're satisfied with your changes, rebase with development:
 
 `git checkout development`
+
 `git pull`
+
 `git checkout your-branch-name`
+
 `git rebase development`
 
 And fix merge errors.
@@ -61,6 +64,9 @@ And assign someone to your pull request.
 When your pull request gets approved, your changes will now be merged into development. To actually see the changes on the website, you need to merge the development branch with master:
 
 `git checkout development`
+
 `git pull`
+
 `git checkout master`
+
 `git merge development`
