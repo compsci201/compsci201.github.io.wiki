@@ -1,6 +1,6 @@
-To create new assignments, create a folder named that assignment in lowercase, e.g. "dna".
+To create new assignments, create a folder named that assignment in lowercase, e.g. `dna`.
 
-Then add it in the _config.yml file, under assignments: e.g. "- title: dna".
+Then add it in the _config.yml file, under assignments: e.g. `- title: dna`.
 
 Put an index.md file: this will be the first page that it goes to. Pages should have the following frontmatter:
 
