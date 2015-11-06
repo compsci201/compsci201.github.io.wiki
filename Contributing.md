@@ -36,6 +36,14 @@ Push your changes:
 
 ---
 
+To see your changes locally, run Jekyll:
+
+`jekyll serve --port 5000 --watch`
+
+Point your web browser to `localhost:5000` to view your changes. It should rebuild automatically when you save your changes.
+
+---
+
 When you're satisfied with your changes, rebase with development:
 ```
 git checkout development
