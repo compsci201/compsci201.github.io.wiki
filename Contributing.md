@@ -1,4 +1,4 @@
-You'll need [Git](https://git-scm.com/) and [Jekyll](https://github.com/jekyll/jekyll). You may also find [Hub](https://github.com/jekyll/jekyll) useful (e.g. if you want to pull-request from command line).
+You'll need [Git](https://git-scm.com/) and [Jekyll](https://github.com/jekyll/jekyll). You may also find [Hub](https://github.com/jekyll/jekyll) useful (e.g. if you want to pull-request from command line). If you want the same code highlighter that Github uses, get [Pygments](http://pygments.org/download/).
 
 After installing the above, clone the repo:
 
