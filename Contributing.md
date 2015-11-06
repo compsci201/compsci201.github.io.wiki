@@ -1,6 +1,8 @@
-Github pages uses the [Jekyll](https://jekyllrb.com/), so you'll be writing in [Markdown](https://daringfireball.net/projects/markdown/) syntax (which is basically plain text, but you can also mix in HTML tags).
+# Overview
 
----
+Github pages uses the [Jekyll](https://jekyllrb.com/), so you'll be writing assignments in [Markdown](https://daringfireball.net/projects/markdown/) syntax (which is basically plain text, but you can also mix in HTML tags).
+
+# Installation
 
 You'll need [Git](https://git-scm.com/) and [Jekyll](https://github.com/jekyll/jekyll). You may also find [Hub](https://github.com/jekyll/jekyll) useful (e.g. if you want to pull-request from command line). If you want the same code highlighter that Github uses, get [Pygments](http://pygments.org/download/).
 
